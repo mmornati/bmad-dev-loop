@@ -10,6 +10,8 @@ export default defineConfig({
   lastUpdated: true,
   appearance: 'dark',
   head: [
+    // Page views, counted without cookies on the author's server (see public/hit.js).
+    ['script', { src: '/bmad-dev-loop/hit.js', defer: '' }],
     ['meta', { name: 'theme-color', content: '#0b1020' }],
     ['meta', { name: 'og:type', content: 'website' }],
     ['meta', { name: 'og:title', content: 'bmad-dev-loop' }],
